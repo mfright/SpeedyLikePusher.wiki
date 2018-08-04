@@ -1,6 +1,5 @@
-//----------------------------------------------//
-//  Speedy "Like" button pusher for Instagram.  //
-//----------------------------------------------//
+
+Speedy "Like" button pusher for Instagram. 
 
 
 1.ABSTRACT
