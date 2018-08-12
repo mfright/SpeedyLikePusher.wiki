@@ -4,14 +4,14 @@ Speedy LIKE/GOOD sender for Instagram
 
 ■1.ABSTRACT
 
-Are you tired to send "LIKE"s on your timeline / hash-tagged photos in Instagram?
-This software is to do double-click each photos for "LIKE".
+Are you tired to send "LIKE"s or "GOOD"s on your timeline / hash-tagged photos in Instagram?
+This software is to do double-click each photos for "LIKE"/"GOOD".
 A. Your main time line.
 B. Photos thumbnail page of a hash-tag.
 
 このソフトウェアは、Instagramのタイムラインやタグの写真一覧画面にて、
 自動でダブルクリックしていくことで「いいね」送信していくものです。
-「いいね」を押して回るのが面倒な時、１時間弱ほどで制限手前まで「いいね」送信できます。
+「いいね」を押して回るのが面倒な時、１時間弱ほどで制限手前まで「いいね」を付けてまわることができます。
 
 
 
