@@ -1,7 +1,6 @@
-//--------------------------------------//
-// いいね連射砲インスタグラム用            //
-// Speedy LIKE/GOOD sender for Instagram//   
-//--------------------------------------//
+Speedy LIKE/GOOD sender for Instagram
+
+いいね連射砲 インスタグラム用
 
 ■1.ABSTRACT
 
